@@ -1,0 +1,6 @@
+{
+  "name": "Klangbuch",
+  "description": "Illustrated German story booklets with Nebensatz grammar highlights, vocabulary notes, and downloadable print-ready PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
